@@ -1,0 +1,4 @@
+茜特菈莉 w(0.3),e,wait(0.2),keypress(Q),ready
+芙宁娜 e,wait(0.2),keypress(Q),ready
+爱可菲 e,wait(0.2),keypress(Q),ready
+丝柯克  e,wait(0.15),attack(5.2),keypress(Q),wait(0.15),attack(2.8),charge(0.8),attack(2.8),charge(0.8)
